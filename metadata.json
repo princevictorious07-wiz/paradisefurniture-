@@ -1,0 +1,6 @@
+{
+  "name": "Prince Best Furniture",
+  "description": "Handcrafted hardwood furniture, tailored upholstery, and bespoke interior consultations in Wukari, Taraba State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
